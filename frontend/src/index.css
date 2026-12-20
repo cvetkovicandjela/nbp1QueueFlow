@@ -1,0 +1,292 @@
+:root {
+    --bg: #f5f7fa;
+    --card: #ffffff;
+    --text: #1f2933;
+    --muted: #6b7280;
+    --primary: #4f46e5;
+    --border: #e5e7eb;
+    --danger: #dc2626;
+    --ok: #16a34a;
+    --warn: #d97706;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, "Segoe UI", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+/* navigacija */
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 12px 24px;
+    background: #111827;
+    color: #fff;
+}
+
+    .navbar a {
+        color: #fff;
+    }
+
+.brand {
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 16px;
+    flex: 1;
+}
+
+.nav-user {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+/*  dugmad i forme */
+button,
+.btn {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    display: inline-block;
+}
+
+    button:disabled {
+        background: #9ca3af;
+        cursor: not-allowed;
+    }
+
+    button.secondary,
+    .btn.secondary {
+        background: #e5e7eb;
+        color: var(--text);
+    }
+
+    button.danger {
+        background: var(--danger);
+    }
+
+    button.ok {
+        background: var(--ok);
+    }
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.form-row {
+    margin-bottom: 14px;
+}
+
+.form-box {
+    max-width: 400px;
+    margin: 40px auto;
+    background: var(--card);
+    padding: 24px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+}
+
+/*  kartice*/
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+    color: var(--text);
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.stack > * + * {
+    margin-top: 14px;
+}
+
+.row-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* poruke */
+.error {
+    color: var(--danger);
+    background: #fee2e2;
+    padding: 10px 14px;
+    border-radius: 6px;
+}
+
+.info {
+    background: #e0e7ff;
+    padding: 10px 14px;
+    border-radius: 6px;
+}
+
+/*tiket */
+.ticket-card {
+    max-width: 520px;
+    margin: 24px auto;
+    background: var(--card);
+    border: 2px solid var(--primary);
+    border-radius: 16px;
+    padding: 28px;
+    text-align: center;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-bottom: 4px;
+}
+
+.big-number {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.called-box {
+    background: #dcfce7;
+    color: #166534;
+    padding: 16px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.live {
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.status {
+    display: inline-block;
+    padding: 2px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    color: #fff;
+}
+
+    .status.WAITING {
+        background: var(--warn);
+    }
+
+    .status.CALLED {
+        background: var(--primary);
+    }
+
+    .status.COMPLETED {
+        background: var(--ok);
+    }
+
+    .status.CANCELLED {
+        background: #6b7280;
+    }
+
+    .status.SKIPPED {
+        background: var(--danger);
+    }
+
+/* tabele  */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+}
+
+.tabs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+/*  admin panel  */
+input[type="checkbox"] {
+    width: auto;
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+    .checkbox-row label {
+        margin: 0;
+    }
+
+.priority {
+    color: var(--warn);
+    font-weight: 700;
+}

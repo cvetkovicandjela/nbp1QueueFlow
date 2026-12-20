@@ -1,0 +1,266 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|c:\\users\\smartpc\\desktop\\queueflow\\queueflow\\hubs\\queuehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|solutionrelative:queueflow\\hubs\\queuehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|c:\\users\\smartpc\\desktop\\queueflow\\queueflow\\services\\queuesubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|solutionrelative:queueflow\\services\\queuesubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|c:\\users\\smartpc\\desktop\\queueflow\\queueflow\\services\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|solutionrelative:queueflow\\services\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|c:\\users\\smartpc\\desktop\\queueflow\\queueflow\\services\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|solutionrelative:queueflow\\services\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|c:\\users\\smartpc\\desktop\\queueflow\\queueflow\\services\\servicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|solutionrelative:queueflow\\services\\servicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|c:\\users\\smartpc\\desktop\\queueflow\\queueflow\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|solutionrelative:queueflow\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|c:\\users\\smartpc\\desktop\\queueflow\\queueflow\\queueflow.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|solutionrelative:queueflow\\queueflow.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|c:\\users\\smartpc\\desktop\\queueflow\\queueflow\\services\\rediskeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|solutionrelative:queueflow\\services\\rediskeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|c:\\users\\smartpc\\desktop\\queueflow\\queueflow\\model\\requests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|solutionrelative:queueflow\\model\\requests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|c:\\users\\smartpc\\desktop\\queueflow\\queueflow\\model\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|solutionrelative:queueflow\\model\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|c:\\users\\smartpc\\desktop\\queueflow\\queueflow\\model\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|solutionrelative:queueflow\\model\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|c:\\users\\smartpc\\desktop\\queueflow\\queueflow\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|solutionrelative:queueflow\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|c:\\users\\smartpc\\desktop\\queueflow\\queueflow\\model\\hashhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|solutionrelative:queueflow\\model\\hashhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|c:\\users\\smartpc\\desktop\\queueflow\\queueflow\\model\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|solutionrelative:queueflow\\model\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|c:\\users\\smartpc\\desktop\\queueflow\\queueflow\\queueflow.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{7874BF3D-33BF-4EBA-A607-5DC33528906A}|QueueFlow\\QueueFlow.csproj|solutionrelative:queueflow\\queueflow.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QueueHub.cs",
+              "DocumentMoniker": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Hubs\\QueueHub.cs",
+              "RelativeDocumentMoniker": "QueueFlow\\Hubs\\QueueHub.cs",
+              "ToolTip": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Hubs\\QueueHub.cs",
+              "RelativeToolTip": "QueueFlow\\Hubs\\QueueHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T22:05:42.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QueueSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Services\\QueueSubscriber.cs",
+              "RelativeDocumentMoniker": "QueueFlow\\Services\\QueueSubscriber.cs",
+              "ToolTip": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Services\\QueueSubscriber.cs",
+              "RelativeToolTip": "QueueFlow\\Services\\QueueSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T22:04:43.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Services\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "QueueFlow\\Services\\DataSeeder.cs",
+              "ToolTip": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Services\\DataSeeder.cs",
+              "RelativeToolTip": "QueueFlow\\Services\\DataSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T22:03:10.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TicketRepository.cs",
+              "DocumentMoniker": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Services\\TicketRepository.cs",
+              "RelativeDocumentMoniker": "QueueFlow\\Services\\TicketRepository.cs",
+              "ToolTip": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Services\\TicketRepository.cs",
+              "RelativeToolTip": "QueueFlow\\Services\\TicketRepository.cs",
+              "ViewState": "AgIAAPkAAAAAAAAAAAAAAAQBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T22:02:06.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServiceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Services\\ServiceRepository.cs",
+              "RelativeDocumentMoniker": "QueueFlow\\Services\\ServiceRepository.cs",
+              "ToolTip": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Services\\ServiceRepository.cs",
+              "RelativeToolTip": "QueueFlow\\Services\\ServiceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T22:01:15.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "QueueFlow\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Services\\AuthService.cs",
+              "RelativeToolTip": "QueueFlow\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T21:59:59.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RedisKeys.cs",
+              "DocumentMoniker": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Services\\RedisKeys.cs",
+              "RelativeDocumentMoniker": "QueueFlow\\Services\\RedisKeys.cs",
+              "ToolTip": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Services\\RedisKeys.cs",
+              "RelativeToolTip": "QueueFlow\\Services\\RedisKeys.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T21:46:02.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Requests.cs",
+              "DocumentMoniker": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Model\\Requests.cs",
+              "RelativeDocumentMoniker": "QueueFlow\\Model\\Requests.cs",
+              "ToolTip": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Model\\Requests.cs",
+              "RelativeToolTip": "QueueFlow\\Model\\Requests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T21:42:26.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Model\\Ticket.cs",
+              "RelativeDocumentMoniker": "QueueFlow\\Model\\Ticket.cs",
+              "ToolTip": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Model\\Ticket.cs",
+              "RelativeToolTip": "QueueFlow\\Model\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T21:41:40.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Model\\Service.cs",
+              "RelativeDocumentMoniker": "QueueFlow\\Model\\Service.cs",
+              "ToolTip": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Model\\Service.cs",
+              "RelativeToolTip": "QueueFlow\\Model\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T21:41:04.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Model\\User.cs",
+              "RelativeDocumentMoniker": "QueueFlow\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Model\\User.cs",
+              "RelativeToolTip": "QueueFlow\\Model\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T21:40:21.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HashHelper.cs",
+              "DocumentMoniker": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Model\\HashHelper.cs",
+              "RelativeDocumentMoniker": "QueueFlow\\Model\\HashHelper.cs",
+              "ToolTip": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Model\\HashHelper.cs",
+              "RelativeToolTip": "QueueFlow\\Model\\HashHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T21:39:51.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Constants.cs",
+              "DocumentMoniker": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Model\\Constants.cs",
+              "RelativeDocumentMoniker": "QueueFlow\\Model\\Constants.cs",
+              "ToolTip": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\Model\\Constants.cs",
+              "RelativeToolTip": "QueueFlow\\Model\\Constants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T21:38:30.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "QueueFlow.csproj",
+              "DocumentMoniker": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\QueueFlow.csproj",
+              "RelativeDocumentMoniker": "QueueFlow\\QueueFlow.csproj",
+              "ToolTip": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\QueueFlow.csproj",
+              "RelativeToolTip": "QueueFlow\\QueueFlow.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-19T21:34:04.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QueueFlow",
+              "DocumentMoniker": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\QueueFlow.csproj",
+              "RelativeDocumentMoniker": "QueueFlow\\QueueFlow.csproj",
+              "ToolTip": "C:\\Users\\SmartPC\\Desktop\\QueueFlow\\QueueFlow\\QueueFlow.csproj",
+              "RelativeToolTip": "QueueFlow\\QueueFlow.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-19T21:33:01.925Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
